@@ -6,3 +6,7 @@
 	path = discourse-sms
 	url = ../discourse-sms
 	branch = main
+[submodule "discourse-huawei-login"]
+	path = discourse-huawei-login
+	url = ../discourse-huawei-login
+	branch = main
