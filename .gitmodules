@@ -1,0 +1,4 @@
+[submodule "discourse-user-fields-config"]
+	path = discourse-user-fields-config
+	url = ../discourse-user-fields-config
+	branch = main
