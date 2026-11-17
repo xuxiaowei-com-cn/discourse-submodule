@@ -46,3 +46,7 @@
 	path = discourse-weixin-login
 	url = ../discourse-weixin-login
 	branch = main
+[submodule "discourse-geo-domain-redirect"]
+	path = discourse-geo-domain-redirect
+	url = ../discourse-geo-domain-redirect
+	branch = main
