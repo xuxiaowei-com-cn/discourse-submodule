@@ -2,3 +2,7 @@
 	path = discourse-user-fields-config
 	url = ../discourse-user-fields-config
 	branch = main
+[submodule "discourse-sms"]
+	path = discourse-sms
+	url = ../discourse-sms
+	branch = main
