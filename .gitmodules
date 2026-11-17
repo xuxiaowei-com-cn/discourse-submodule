@@ -58,3 +58,7 @@
 	path = discourse-keyword-guard
 	url = ../discourse-keyword-guard
 	branch = main
+[submodule "discourse-post-geoip"]
+	path = discourse-post-geoip
+	url = ../discourse-post-geoip
+	branch = main
