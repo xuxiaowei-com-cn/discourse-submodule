@@ -18,3 +18,7 @@
 	path = discourse-douyin-login
 	url = ../discourse-douyin-login
 	branch = main
+[submodule "discourse-alipay-login"]
+	path = discourse-alipay-login
+	url = ../discourse-alipay-login
+	branch = main
