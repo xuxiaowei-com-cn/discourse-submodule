@@ -38,3 +38,7 @@
 	path = discourse-dingtalk-login
 	url = ../discourse-dingtalk-login
 	branch = main
+[submodule "discourse-gitee-login"]
+	path = discourse-gitee-login
+	url = ../discourse-gitee-login
+	branch = main
