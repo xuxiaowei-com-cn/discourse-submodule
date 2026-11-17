@@ -50,3 +50,7 @@
 	path = discourse-geo-domain-redirect
 	url = ../discourse-geo-domain-redirect
 	branch = main
+[submodule "discourse-baidu-tongji"]
+	path = discourse-baidu-tongji
+	url = ../discourse-baidu-tongji
+	branch = main
