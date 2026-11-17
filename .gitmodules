@@ -42,3 +42,7 @@
 	path = discourse-gitee-login
 	url = ../discourse-gitee-login
 	branch = main
+[submodule "discourse-weixin-login"]
+	path = discourse-weixin-login
+	url = ../discourse-weixin-login
+	branch = main
