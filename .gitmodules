@@ -10,3 +10,7 @@
 	path = discourse-huawei-login
 	url = ../discourse-huawei-login
 	branch = main
+[submodule "discourse-qq-login"]
+	path = discourse-qq-login
+	url = ../discourse-qq-login
+	branch = main
