@@ -26,3 +26,7 @@
 	path = discourse-weibo-login
 	url = ../discourse-weibo-login
 	branch = main
+[submodule "discourse-baidu-login"]
+	path = discourse-baidu-login
+	url = ../discourse-baidu-login
+	branch = main
