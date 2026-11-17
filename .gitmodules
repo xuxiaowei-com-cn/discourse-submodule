@@ -14,3 +14,7 @@
 	path = discourse-qq-login
 	url = ../discourse-qq-login
 	branch = main
+[submodule "discourse-douyin-login"]
+	path = discourse-douyin-login
+	url = ../discourse-douyin-login
+	branch = main
