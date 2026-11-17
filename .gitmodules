@@ -34,3 +34,7 @@
 	path = discourse-feishu-login
 	url = ../discourse-feishu-login
 	branch = main
+[submodule "discourse-dingtalk-login"]
+	path = discourse-dingtalk-login
+	url = ../discourse-dingtalk-login
+	branch = main
