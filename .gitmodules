@@ -54,3 +54,7 @@
 	path = discourse-baidu-tongji
 	url = ../discourse-baidu-tongji
 	branch = main
+[submodule "discourse-keyword-guard"]
+	path = discourse-keyword-guard
+	url = ../discourse-keyword-guard
+	branch = main
