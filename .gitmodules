@@ -30,3 +30,7 @@
 	path = discourse-baidu-login
 	url = ../discourse-baidu-login
 	branch = main
+[submodule "discourse-feishu-login"]
+	path = discourse-feishu-login
+	url = ../discourse-feishu-login
+	branch = main
