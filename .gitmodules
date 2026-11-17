@@ -22,3 +22,7 @@
 	path = discourse-alipay-login
 	url = ../discourse-alipay-login
 	branch = main
+[submodule "discourse-weibo-login"]
+	path = discourse-weibo-login
+	url = ../discourse-weibo-login
+	branch = main
