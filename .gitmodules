@@ -62,3 +62,8 @@
 	path = discourse-post-geoip
 	url = ../discourse-post-geoip
 	branch = main
+
+[submodule "discourse-custom-dictionary"]
+	path = discourse-custom-dictionary
+	url = ../discourse-custom-dictionary
+	branch = main
