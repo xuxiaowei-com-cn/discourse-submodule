@@ -67,3 +67,7 @@
 	path = discourse-custom-dictionary
 	url = ../discourse-custom-dictionary
 	branch = main
+[submodule "discourse-uploads-approval"]
+	path = discourse-uploads-approval
+	url = ../discourse-uploads-approval
+	branch = main
