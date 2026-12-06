@@ -71,3 +71,7 @@
 	path = discourse-uploads-approval
 	url = ../discourse-uploads-approval
 	branch = main
+[submodule "discourse-apple-app-login"]
+	path = discourse-apple-app-login
+	url = ../discourse-apple-app-login
+	branch = main
