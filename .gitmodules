@@ -75,3 +75,7 @@
 	path = discourse-apple-app-login
 	url = ../discourse-apple-app-login
 	branch = main
+[submodule "discourse-feedback"]
+	path = discourse-feedback
+	url = ../discourse-feedback
+	branch = main
