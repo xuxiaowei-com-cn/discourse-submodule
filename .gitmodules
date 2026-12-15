@@ -79,3 +79,7 @@
 	path = discourse-feedback
 	url = ../discourse-feedback
 	branch = main
+[submodule "discourse-password-login"]
+	path = discourse-password-login
+	url = ../discourse-password-login
+	branch = main
