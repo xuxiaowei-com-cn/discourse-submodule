@@ -83,3 +83,7 @@
 	path = discourse-password-login
 	url = ../discourse-password-login
 	branch = main
+[submodule "discourse-flag-block"]
+	path = discourse-flag-block
+	url = ../discourse-flag-block
+	branch = main
