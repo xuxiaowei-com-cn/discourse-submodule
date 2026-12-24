@@ -87,3 +87,7 @@
 	path = discourse-flag-block
 	url = ../discourse-flag-block
 	branch = main
+[submodule "discourse-app-download-banner"]
+	path = discourse-app-download-banner
+	url = https://cnb.cool/xuxiaowei.com.cn/discourse-app-download-banner
+	branch = main
